@@ -1,3 +1,5 @@
+[![A crowd of speech bubbles with faces, among them a reporter, a photographer and a podcaster, two of them holding up the BlogNews logo](https://github.com/blognewsam/.github/blob/main/assets/banner.jpg?raw=true)](https://www.blognews.am/)
+
 # BlogNews.am
 
 A news and blog site from Armenia, in [Armenian](https://www.blognews.am/) and [Russian](https://www.blognews.am/rus/):
